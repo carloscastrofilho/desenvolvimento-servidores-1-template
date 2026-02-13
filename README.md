@@ -1,3 +1,7 @@
+|--
+| ![w:100](./img/cursos-h/si-c-v.png) | |![w:100](./img/fatec-tq.svg)
+
+
 # desenvolvimento-servidores-1-template
 
 Repositorio criado para servir como template aos alunos da Disciplina Desenvolvimento de Servidores I, da Fatec Taquaritinga, no 1º Semestre de 2026.
