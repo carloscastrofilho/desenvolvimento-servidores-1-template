@@ -1,0 +1,21 @@
+{
+  "name": "desenvolvimento-servidores-1-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carloscastrofilho/desenvolvimento-servidores-1-template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/carloscastrofilho/desenvolvimento-servidores-1-template/issues"
+  },
+  "homepage": "https://github.com/carloscastrofilho/desenvolvimento-servidores-1-template#readme"
+}
